@@ -1,0 +1,20 @@
+<p>
+  This is my first angular component!
+</p>
+
+<h1>{{ title }}</h1>
+
+
+<button [disabled]="isDisabled"
+(click)="onClick()">Toggle</button>
+
+
+<h1>{{ count() }}</h1>
+<h1>{{ doubleCount() }}</h1>
+<!-- <h1>{{ getDoubleCount() }}</h1> -->
+
+<button (click)="increaseCounter()">+</button>
+<button (click)="decreaseCounter()">-</button>
+
+
+<button (click)="resetCounter()">Reset</button>
