@@ -2,10 +2,12 @@ import { Component, signal } from '@angular/core';
 import { Product } from '../product';
 import { ProductCard } from '../product-card/product-card';
 import { MatIcon } from '@angular/material/icon';
+import { NgTemplateOutlet } from '@angular/common';
+// import { NgTemplateOutlet } from "../../../../node_modules/@angular/common/types/_common_module-chunk";
 
 @Component({
   selector: 'app-products-grid',
-  imports: [ProductCard,MatIcon],
+  imports: [ProductCard, MatIcon],
   templateUrl: './products-grid.html',
   styleUrl: './products-grid.scss',
 })

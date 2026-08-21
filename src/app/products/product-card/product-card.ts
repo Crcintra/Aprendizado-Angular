@@ -1,6 +1,8 @@
+import { Product } from './../product';
 import { Component, input, Input } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
+import { __runInitializers } from 'tslib';
 
 @Component({
   selector: 'app-product-card',
@@ -10,5 +12,6 @@ import { MatCardModule } from '@angular/material/card';
 })
 export class ProductCard {
 
-@Input() product!: any;
+readonly product = input.required<Product>();
+readonly addButtonLabel = input('Add to Cart');
 }
